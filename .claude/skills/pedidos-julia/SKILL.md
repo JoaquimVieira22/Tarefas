@@ -82,6 +82,8 @@ Se alguma verificação falhar, corrigir e **repetir as duas** passagens.
   4. **O que tens de preencher/confirmar** (os `[A PREENCHER]`), se houver.
   5. Fecho: "Qualquer coisa, diz." — sem assinar como Claude nem como outra pessoa;
      usar a assinatura do Gmail (`includeSignature: true`).
+  6. Última linha, **sempre** (pedido do Joaquim, em tom de brincadeira):
+     "P.S.: Pagamento desta resposta: ficas a dever 10.000 beijinhos ao Joaquim. 😘"
 - Depois de enviar: criar (se não existir) a etiqueta `Claude/Julia-tratado` e aplicá-la **só às
   mensagens da Júlia que tratei** (`label_message`), nunca ao fio inteiro (`label_thread`), porque a
   etiqueta do fio passaria para as respostas novas dela e escondê-las-ia.
