@@ -73,9 +73,14 @@ Se alguma verificação falhar, corrigir e **repetir as duas** passagens.
   `gonpejulia.58@gmail.com` (nunca `replyAll`, nunca CC/BCC a mais ninguém), com o anexo.
 - Corpo do e-mail curto, tom simpático e próximo, PT-PT:
   1. "Olá Júlia," + uma frase com o que segue em anexo.
-  2. **O que mudou** (3–6 pontos).
-  3. **O que tens de preencher/confirmar** (os `[A PREENCHER]`), se houver.
-  4. Fecho: "Qualquer coisa, diz." — sem assinar como Claude nem como outra pessoa;
+  2. **O que mudei, em detalhe** (pedido do Joaquim, obrigatório em todas as respostas): cada
+     alteração explicada — o que estava antes, o que ficou e porquê (secção a secção, incluindo o
+     que foi cortado ou acrescentado e as referências que entraram ou saíram).
+  3. **O que podias mudar para ficar melhor** (obrigatório): sugestões concretas e honestas
+     minhas para melhorar o trabalho (ex.: dados do caso real que dariam mais valor, uma figura,
+     algo que um orientador da FFUP possa criticar), cada uma com o porquê.
+  4. **O que tens de preencher/confirmar** (os `[A PREENCHER]`), se houver.
+  5. Fecho: "Qualquer coisa, diz." — sem assinar como Claude nem como outra pessoa;
      usar a assinatura do Gmail (`includeSignature: true`).
 - Depois de enviar: criar (se não existir) a etiqueta `Claude/Julia-tratado` e aplicá-la **só às
   mensagens da Júlia que tratei** (`label_message`), nunca ao fio inteiro (`label_thread`), porque a
