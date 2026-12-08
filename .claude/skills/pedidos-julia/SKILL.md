@@ -23,6 +23,8 @@ autorizou que eu faça o que ela pede e lhe responda diretamente, **dentro das r
 
 ## Como encontrar pedidos novos
 1. Gmail `search_threads` com `from:gonpejulia.58@gmail.com -label:Claude/Julia-tratado newer_than:7d`.
+   A etiqueta é posta **em cada mensagem** dela já tratada (nunca na conversa inteira), por isso uma
+   resposta nova dela numa conversa antiga continua a aparecer nesta pesquisa.
 2. Para cada fio, `get_thread` e ver a **última mensagem**: se for da Júlia e ainda não
    tiver resposta minha/do Joaquim depois dela, é um pedido por tratar.
 3. Se o Joaquim já respondeu depois dela, não fazer nada (ele tratou à mão).
@@ -75,7 +77,9 @@ Se alguma verificação falhar, corrigir e **repetir as duas** passagens.
   3. **O que tens de preencher/confirmar** (os `[A PREENCHER]`), se houver.
   4. Fecho: "Qualquer coisa, diz." — sem assinar como Claude nem como outra pessoa;
      usar a assinatura do Gmail (`includeSignature: true`).
-- Depois de enviar: criar (se não existir) e aplicar a etiqueta `Claude/Julia-tratado` ao fio.
+- Depois de enviar: criar (se não existir) a etiqueta `Claude/Julia-tratado` e aplicá-la **só às
+  mensagens da Júlia que tratei** (`label_message`), nunca ao fio inteiro (`label_thread`), porque a
+  etiqueta do fio passaria para as respostas novas dela e escondê-las-ia.
 - Avisar o Joaquim no fim da execução: uma linha por pedido tratado (o que ela pediu, o que
   enviei, link do e-mail).
 
