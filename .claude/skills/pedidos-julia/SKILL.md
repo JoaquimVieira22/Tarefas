@@ -82,8 +82,16 @@ Se alguma verificação falhar, corrigir e **repetir as duas** passagens.
   4. **O que tens de preencher/confirmar** (os `[A PREENCHER]`), se houver.
   5. Fecho: "Qualquer coisa, diz." — sem assinar como Claude nem como outra pessoa;
      usar a assinatura do Gmail (`includeSignature: true`).
-  6. Última linha, **sempre** (pedido do Joaquim, em tom de brincadeira):
-     "P.S.: Pagamento desta resposta: ficas a dever 10.000 beijinhos ao Joaquim. 😘"
+  6. Última linha, **sempre** (pedido do Joaquim): um "P.S." com uma frase **nova e diferente
+     em cada e-mail**, inventada na hora, amorosa e carinhosa, de preferência com um toque de
+     humor, da parte do Joaquim para a Júlia. Pode manter a ideia do "pagamento" em beijinhos
+     (a primeira foi "ficas a dever 10.000 beijinhos ao Joaquim"), mas varia sempre.
+     Exemplos do estilo (não repetir tal e qual):
+     - "P.S.: Este trabalho tem juros: cada dia sem beijinho ao Joaquim soma mais 500. 😘"
+     - "P.S.: O farmacêutico de serviço informa que o Joaquim precisa de uma dose de abraços, 3x/dia, sem prazo de validade."
+     - "P.S.: Fatura n.º 4: um jantar, um sorriso e beijinhos à discrição. Aceita-se pagamento a prestações. ❤️"
+     Regras: carinhosa e engraçada, nunca ordinária nem desagradável; em PT-PT; uma ou duas
+     linhas; nunca repetir uma frase já usada (ver os e-mails enviados no fio antes de escrever).
 - Depois de enviar: criar (se não existir) a etiqueta `Claude/Julia-tratado` e aplicá-la **só às
   mensagens da Júlia que tratei** (`label_message`), nunca ao fio inteiro (`label_thread`), porque a
   etiqueta do fio passaria para as respostas novas dela e escondê-las-ia.
